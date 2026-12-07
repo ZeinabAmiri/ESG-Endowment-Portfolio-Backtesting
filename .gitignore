@@ -1,0 +1,15 @@
+# Do not publish licensed data, raw model exports or personal local workbooks
+portfolio_prices*.csv
+benchmark_prices*.csv
+Price History*.xlsx
+GridExport*.xlsx
+clean_holdings*.csv
+*.rar
+*_Private_Source*
+outputs/
+monthly_backtest_outputs/
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store

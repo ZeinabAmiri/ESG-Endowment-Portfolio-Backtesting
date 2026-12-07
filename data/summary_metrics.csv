@@ -1,0 +1,8 @@
+metric,esg_portfolio,russell_3000,unit
+Annualized compounded return,0.1474354011,0.1302609284,fraction
+Annualized volatility,0.1671632515,0.1569942626,fraction
+Reported Sharpe proxy CAGR / volatility,0.8819845259,0.8297177628,ratio
+Maximum drawdown,-0.1612939275,-0.2548395212,fraction
+Terminal wealth from 1 dollar,2.0823351917,1.9214089647,USD
+Tracking error,0.1038983162,,fraction
+Average ESG score,73.86649927,,score
